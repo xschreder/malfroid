@@ -1,0 +1,66 @@
+product_id	statut	titre_fr	titre_en_actuel	obsolete	titre_en_woocommerce	recommandation	titre_recommande	raison	decision_malfroid
+15670210724172	ACTIVE	Ceinture Aston	"Belt ""Aston"""	oui	Belt « Aston »	garder	"Belt ""Aston"""	guillemets français à éviter en anglais ; titre FR modifié, à réenregistrer pour lever « obsolète »	
+15670210756940	ACTIVE	Ceinture Aston	"Belt ""Aston"""	oui	Belt « Aston »	garder	"Belt ""Aston"""	idem	
+15670210822476	ACTIVE	Ceinture Furka	"Belt ""Furka"""	oui	Belt « FURKA »	garder	"Belt ""Furka"""	idem	
+15670214787404	ACTIVE	Coffret Intendant Saphir	"Saphir ""Intendant"" gift set"		The Intendant Valet Box	garder	"Saphir ""Intendant"" gift set"	cohérent avec les coffrets Écrin et Esthète	
+15670209151308	ACTIVE	Coffret esthète Saphir	"The Saphir ""Esthete"" set"		The Saphir Esthete Kit	garder	"The Saphir ""Esthete"" set"	cohérent avec les coffrets Écrin et Intendant	
+15670209085772	ACTIVE	Coffret Écrin Saphir	"The Saphir ""Ecrin"" gift set"		The Ecrin Gift Set	garder	"The Saphir ""Ecrin"" gift set"	mentionne Saphir, comme les autres coffrets	
+15670211739980	ACTIVE	Collection Femme - Bottine Berrière II	Women's Collection - Berrière II Boot		Women’s collection – Boots Berriere II	garder	Women's Collection - Berrière II Boot	WooCommerce écrit Berriere sans accent	
+15670211871052	ACTIVE	Collection Femme - Bottine Berrière II	Women's Collection - Berrière II Boot		Women’s collection – Boots Berrière II	garder	Women's Collection - Berrière II Boot	cohérent avec les 3 autres fiches femme	
+15670211969356	ACTIVE	Collection Femme - Bottine Berrière II	Women's Collection - Berrière II Boot		Women’s collection – Boots Berriere II	garder	Women's Collection - Berrière II Boot	WooCommerce écrit Berriere sans accent	
+15670212002124	ACTIVE	Collection Femme - Bottine Berrière II	Women's Collection - Berrière II Boot		Women’s collection – Boots Berriere II	garder	Women's Collection - Berrière II Boot	WooCommerce écrit Berriere sans accent	
+15670214394188	ACTIVE	Crème pommadier Saphir Médaille d'or	"Saphir ""Médaille d'Or"" Cream"		Crème 1925 Pommadier Cream	garder	"Saphir ""Médaille d'Or"" Cream"	le titre WooCommerce mélange français et anglais	
+15670214623564	ACTIVE	Crèmes Saphir Médaille d'or cuirs spéciaux	"Saphir ""Médaille d'Or"" creams for special leathers"		Saphir Médaille d’Or Creams for Special Leathers	garder	"Saphir ""Médaille d'Or"" creams for special leathers"	équivalent ; seule la typographie change	
+15670220226892	ACTIVE	Embauchoirs bottier	Shoe trees “made to our lasts”		Shoe trees « made to our lasts »	garder	Shoe trees “made to our lasts”	guillemets anglais plutôt que français	
+15670215180620	ACTIVE	PACK d'entretien pour cuir lisse et cuir grainé	Shoe care kit for smooth and grained leather		Caring PACK for smooth and grained leather	garder	Shoe care kit for smooth and grained leather	meilleur anglais que « Caring PACK »	
+15670223405388	ACTIVE	"Pose d'un patin et fer encastré bottier finition ""joker"""	Shoe sole and iron cap plate & handmade “joker” finish		Shoe sole and iron cap plate & handmade « joker » finish	garder	Shoe sole and iron cap plate & handmade “joker” finish	guillemets anglais plutôt que français	
+15670223372620	ACTIVE	Pose d'un patin-fer classique	Traditional rubber sole and iron toe plate		Traditional shoe sole and iron toe plate	garder	Traditional rubber sole and iron toe plate	plus précis : patin = semelle caoutchouc	
+15670219964748	ACTIVE	Pose de patin Vibram et fer Triumph laiton	Classical shoe sole Vibram and Triumph brass toe cap		Classical shoe sole Vibram and brass toe cap	garder	Classical shoe sole Vibram and Triumph brass toe cap	garde Triumph, comme le titre FR	
+15670212067660	ACTIVE	"""1930"" - RESERVE SERIES - A PATINER"	"""1930"" - RESERVE SERIES - FOR PATINA"		“1930” – RESERVE SERIES – For patina	woocommerce	“1930” – RESERVE SERIES – For patina	même forme que JACQUES – RESERVE SERIES – For patina	
+15670219276620	ACTIVE	Bottine Stelvio	Stelvio boot		Boots Stelvio	woocommerce	Boots Stelvio	même schéma que Boots Stelvio Cooper	
+15670218948940	ACTIVE	Chaussettes en fil d'Écosse	Mercerised cotton socks		Mercerised cotton socks in grey	woocommerce	Mercerised cotton socks in grey	le coloris distingue les 3 fiches	
+15670218981708	ACTIVE	Chaussettes en fil d'Écosse	Mercerised cotton socks		Mercerised cotton socks in blue	woocommerce	Mercerised cotton socks in blue	le coloris distingue les 3 fiches	
+15670219047244	ACTIVE	Chaussettes en fil d'Écosse	Mercerised cotton socks		Mercerised cotton socks in black	woocommerce	Mercerised cotton socks in black	le coloris distingue les 3 fiches	
+15727715156300	ACTIVE	Derby Brogue-Master	Brogue-Master derby		Derby Brogue-Master	woocommerce	Derby Brogue-Master	schéma Derby <nom>, comme Derby Defender	
+15670222913868	ACTIVE	Double boucle Scapin	Scapin monk strap		Double monk strap Scapin	woocommerce	Double monk strap Scapin	schéma Double monk strap Scapin, comme les 3 autres	
+15670209839436	ACTIVE	Mocassin Tilsitt	Loafer Tilsitt		Penny loafer Tilsitt	woocommerce	Penny loafer Tilsitt	même schéma que Penny loafer Newport	
+15670210003276	ACTIVE	Mocassin Tilsitt	Loafer Tilsitt		Penny loafer Tilsitt	woocommerce	Penny loafer Tilsitt	même schéma que Penny loafer Newport	
+15670209249612	ACTIVE	Mocassin Vauban Ultra Light Vibram	Loafer Vauban Ultra Light Vibram		Penny loafer Vauban Ultra Light Vibram	woocommerce	Penny loafer Vauban Ultra Light Vibram	même schéma que Penny loafer Newport	
+15670209282380	ACTIVE	Mocassin Vauban Ultra Light Vibram	Loafer Vauban Ultra Light Vibram		Penny loafer Vauban Ultra Light Vibram	woocommerce	Penny loafer Vauban Ultra Light Vibram	même schéma que Penny loafer Newport	
+15670210494796	ACTIVE	Mocassin Villalys Superleggera	 Loafer Villalys Superleggera		Loafer Villalys Superleggera	woocommerce	Loafer Villalys Superleggera	le titre actuel commence par une espace	
+15670220259660	ACTIVE	Richelieu Astoria	Astoria oxford		Oxford Astoria	woocommerce	Oxford Astoria	même schéma que l'autre Oxford Astoria	
+15670220652876	ACTIVE	Richelieu Bristol	Bristol oxford		Oxford Bristol	woocommerce	Oxford Bristol	schéma Oxford <nom>	
+15670220751180	ACTIVE	Richelieu Bristol	Bristol oxford		Oxford Bristol	woocommerce	Oxford Bristol	schéma Oxford <nom>	
+15670220783948	ACTIVE	Richelieu Lannistair	Lannistair oxford		Oxford Lannistair	woocommerce	Oxford Lannistair	schéma Oxford <nom>	
+15670220882252	ACTIVE	Richelieu Lannistair	Lannistair oxford		Oxford Lannistair	woocommerce	Oxford Lannistair	schéma Oxford <nom>	
+15670219243852	ACTIVE	Richelieu Lannistair Cooper	Lannistar Cooper oxford		Oxford Lannistair Cooper	woocommerce	Oxford Lannistair Cooper	le titre actuel écrit Lannistar	
+15670217769292	ACTIVE	Gants cuir de cerf et Kevlar®	"""Rascal"" gloves - Deerskin and Kevlar®"	oui	Gloves « Rascal » deerskin and Kevlar®	autre	Gloves deerskin and Kevlar®	le titre FR ne mentionne plus Rascal ; à confirmer	
+15670218785100	ACTIVE	Gants cuir de cerf et Kevlar®	"""Rascal"" gloves - Deerskin and Kevlar®"	oui	Gloves « Rascal » deerskin and Kevlar®	autre	Gloves deerskin and Kevlar®	idem	
+15670220489036	ACTIVE	Ressemelage Commando Vibram	Vibram Commando resoleing		Vibram Commando Sole fitting	autre	Vibram Commando resoling	« resoleing » est une faute ; ressemelage = resoling	
+15670215901516	ACTIVE	Richelieu Lannistair	Lannistair oxford		Oxford « Lannistair »	autre	Oxford Lannistair	schéma Oxford sans guillemets français, comme les autres Lannistair	
+15670219309388	ACTIVE	Bottine Berrière	Boots Berrière		Boots Berrière	identiques	Boots Berrière	rien à décider	
+15670219342156	ACTIVE	Bottine Berrière	Boots Berrière		Boots Berrière	identiques	Boots Berrière	rien à décider	
+15670221406540	ACTIVE	Bottine Berrière	Boots Berrière		Boots Berrière	identiques	Boots Berrière	rien à décider	
+15727714533708	ACTIVE	Bottine Berrière	Boots Berrière		Boots Berrière	identiques	Boots Berrière	rien à décider	
+15727714500940	ACTIVE	Bottine Berrière II	Boots Berrière II		Boots Berrière II	identiques	Boots Berrière II	rien à décider	
+15727714599244	ACTIVE	Bottine Brogue-Master boot	Boots Brogue-Master		Boots Brogue-Master	identiques	Boots Brogue-Master	rien à décider	
+15727715057996	ACTIVE	Bottine Explorer II	Boots Explorer II		Boots Explorer II	identiques	Boots Explorer II	rien à décider	
+15670209315148	ACTIVE	Bottine Stelvio Cooper	Boots Stelvio Cooper		Boots Stelvio Cooper	identiques	Boots Stelvio Cooper	rien à décider	
+15670220161356	ACTIVE	Double boucle Scapin	Double monk strap Scapin		Double monk strap Scapin	identiques	Double monk strap Scapin	rien à décider	
+15670222848332	ACTIVE	Double boucle Scapin	Double monk strap Scapin		Double monk strap Scapin	identiques	Double monk strap Scapin	rien à décider	
+15670223012172	ACTIVE	Double boucle Scapin	Double monk strap Scapin		Double monk strap Scapin	identiques	Double monk strap Scapin	rien à décider	
+15670219505996	ACTIVE	Double boucle Scapin Cooper	Double monk strap Scapin Cooper		Double monk strap Scapin Cooper	identiques	Double monk strap Scapin Cooper	rien à décider	
+15670219538764	ACTIVE	Double boucle Scapin Cooper	Double monk strap Scapin Cooper		Double monk strap Scapin Cooper	identiques	Double monk strap Scapin Cooper	rien à décider	
+15670222815564	ACTIVE	Embauchoirs classiques	Traditional shoe trees		Traditional shoe trees	identiques	Traditional shoe trees	rien à décider	
+15670209610060	UNLISTED	Gants cuir et laine Harris Tweed	Gloves Harris Tweed wool and leather		Gloves Harris Tweed wool and leather	identiques	Gloves Harris Tweed wool and leather	rien à décider	
+15670209642828	ACTIVE	Gants cuir et laine Harris Tweed	Gloves Harris Tweed wool and leather		Gloves Harris Tweed wool and leather	identiques	Gloves Harris Tweed wool and leather	rien à décider	
+15670220423500	ACTIVE	Glaçage	Glazing		Glazing	identiques	Glazing	rien à décider	
+15670210429260	ACTIVE	Mocassin Goodwood Superleggera	Tassel loafer Goodwood Superleggera		Tassel loafer Goodwood Superleggera	identiques	Tassel loafer Goodwood Superleggera	rien à décider	
+15670209380684	ACTIVE	Mocassin Newport	Penny loafer Newport		Penny loafer Newport	identiques	Penny loafer Newport	rien à décider	
+15670210691404	ACTIVE	Mocassin Newport	Penny loafer Newport		Penny loafer Newport	identiques	Penny loafer Newport	rien à décider	
+15670210330956	ACTIVE	Mocassin Newport Superleggera	Penny loafer Newport Superleggera		Penny loafer Newport Superleggera	identiques	Penny loafer Newport Superleggera	rien à décider	
+15670220063052	ACTIVE	Richelieu Astoria	Oxford Astoria		Oxford Astoria	identiques	Oxford Astoria	rien à décider	
+15670148530508	ACTIVE	Richelieu Rosewood II	Oxford Rosewood II		Oxford Rosewood II	identiques	Oxford Rosewood II	rien à décider	
+15670220554572	ACTIVE	Richelieu one cut Mareuil	Oxford Mareuil		Oxford Mareuil	identiques	Oxford Mareuil	rien à décider	
+15670220947788	ACTIVE	Richelieu one cut Mareuil	Oxford Mareuil		Oxford Mareuil	identiques	Oxford Mareuil	rien à décider	
+15670221144396	ACTIVE	Richelieu one cut Mareuil	Oxford Mareuil		Oxford Mareuil	identiques	Oxford Mareuil	rien à décider	

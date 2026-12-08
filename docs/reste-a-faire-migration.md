@@ -4,6 +4,17 @@
 encore ouvertes du Google Sheet de recette (onglets Site, Technique & lancement, E-mails) et des
 notes de ce dépôt.
 
+## État au 08/12 (vérifié dans Shopify)
+
+- Fait : boutique renommée « Malfroid », fuseau Europe/Paris, adresse « Malfroid Sarl »,
+  entité commerciale principale « Malfroid SARL » (l'ancienne « Malfroid-fr - entity » est archivée),
+  politique de confidentialité corrigée (MALFROID SARL, contact@malfroid.com, 7 rue Villebois-Mareuil),
+  lien « Mentions légales » présent dans le pied de page en ligne (liste des politiques du pied de page Malfroid).
+- Thème en ligne : « Malfroid x NFBS - 1.2.7 (Wikidata) ».
+- Reste ouvert : les 65 titres anglais corrigés à la main le 22/10. Table de décision :
+  `content/translations/titres-anglais-65-decision-2026-12-08.tsv` (26 déjà identiques à l'ancien site,
+  39 à trancher), sauvegarde des valeurs actuelles : `content/translations/sauvegarde-titres-65-en-2026-12-08.json`.
+
 Règles pour le connecteur :
 - Vérifier `{ shop { myshopifyDomain } }` = `malfroid-fr.myshopify.com` avant toute écriture.
 - Le connecteur n'écrit pas sur le thème publié et ne publie pas de thème : les fichiers vont sur
