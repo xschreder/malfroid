@@ -26,17 +26,29 @@ le client paie un tarif par boutique d'expédition.
 - Le calculateur public du site (`/cart/async_shipping_rates.json`) ne renvoie aucun tarif avec
   Chronopost : la simulation passe par l'admin.
 
-## Solution
+## Solution (aide Shopify « What's changing with shipping », lue le 18/12)
 
-**Expédition par marché** (market-driven shipping) : Shopify ouvre l'activation aux marchands depuis le
-01/10/2026 et la rend obligatoire au 01/07/2027. Dans une même option de livraison, quand plusieurs
-tarifs s'appliquent, Shopify facture le plus élevé au lieu de les additionner. Malfroid ne l'a pas
-encore (`shop.features.marketDrivenShipping = false`).
+L'expédition par marché seule ne suffit pas : les tarifs calculés par un transporteur ou une
+application (Chronopost) restent « calculés pour chaque envoi et additionnés ». Seuls les tarifs
+**fixes** d'une même option de livraison sont regroupés : Shopify facture le plus élevé, les autres
+colis apparaissent « Inclus ».
 
-Points à vérifier avant d'activer :
-- compatibilité de l'application Chronopost (tarifs calculés par le transporteur) ;
-- les tarifs se configurent alors par marché (France, UE, Export…), plus dans les profils de livraison ;
-- tester une commande sur deux boutiques juste après l'activation.
+Il faut donc :
+1. Passer à l'expédition par marché : Paramètres > Expédition et livraison > **Mettre à niveau**
+   (bouton présent seulement si la boutique y a accès, accès progressif). Les profils sont convertis
+   automatiquement, les regroupements de produits deviennent des collections non publiées « [Shipping] … ».
+2. Dans le marché France, créer des options à **tarif fixe** portant le même nom que les tarifs
+   Chronopost actuels (relais express 10 €, domicile express 15 €), puis désactiver les tarifs
+   calculés de l'application Chronopost pour ce marché.
+3. Vérifier que l'application Chronopost crée toujours la bonne étiquette (relais ou domicile)
+   à partir d'un tarif fixe, sur une commande test.
+4. Commande test sur deux boutiques : un seul tarif doit être facturé.
+
+Retour arrière : Paramètres > Expédition et livraison > **Revenir en arrière**, avec un motif.
+Possible jusqu'au 01/07/2027. Restaure la configuration d'avant et supprime définitivement les
+changements faits après la mise à niveau, ainsi que les collections « [Shipping] » créées.
+
+Malfroid n'est pas encore passé à l'expédition par marché (`shop.features.marketDrivenShipping = false`).
 
 En attendant : rembourser la part de livraison en trop, ou rapatrier la paire et expédier d'une
 seule boutique.
